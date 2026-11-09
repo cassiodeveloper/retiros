@@ -23,8 +23,12 @@
     "venue_en": "Retreat house",
     "start": "2027-02-17",
     "end": "2027-02-21",
-    "description_pl": "W duchu Ćwiczeń Duchowych Sw. Ignacego. Rekolekcje odbędą się w dniach 17–21 lutego 2027 w domu rekolekcyjnym w Ostrówku. Plakat oraz formularz zapisów zostaną udostępnione wkrótce.",
-    "description_en": "In the spirit of the Spiritual Exercises of St. Ignatius. The retreat will take place on February 17–21, 2027 at the retreat house in Ostrówek. The poster and registration form will be available soon.",
+    "image": "images/posters/feb2027.jpeg",
+    "imageAlt_pl": "Plakat rekolekcji w ciszy w Ostrówku, 17–21 lutego 2027",
+    "imageAlt_en": "Poster for the silent retreat in Ostrówek, February 17–21, 2027",
+    "poster": "images/posters/feb2027.jpeg",
+    "description_pl": "W duchu Ćwiczeń Duchowych Sw. Ignacego. Rekolekcje odbędą się w dniach 17–21 lutego 2027 w domu rekolekcyjnym w Ostrówku. Formularz zapisów zostanie udostępniony wkrótce.",
+    "description_en": "In the spirit of the Spiritual Exercises of St. Ignatius. The retreat will take place on February 17–21, 2027 at the retreat house in Ostrówek. The registration form will be available soon.",
     "published": true
   }
 ]
