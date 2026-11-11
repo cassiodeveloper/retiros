@@ -378,9 +378,7 @@ function renderRetreat(event) {
 
     ${renderPoster(event)}
 
-    <div class="detail-description">
-      <p>${getLocalized(event, "description") || getLocalized(event, "shortDescription") || t("fallback_description")}</p>
-    </div>
+    <div class="detail-description"></div>
 
     <div class="detail-actions">
       ${signup ? `<a class="btn-primary" href="${signup}" target="_blank" rel="noopener">${t("register")}</a>` : ""}
@@ -398,6 +396,14 @@ function renderRetreat(event) {
       </div>
     </div>
   `;
+
+  const description = getLocalized(event, "description") || getLocalized(event, "shortDescription") || t("fallback_description");
+  const descriptionPanel = content.querySelector(".detail-description");
+  description.split(/\n\s*\n/).forEach(paragraph => {
+    const element = document.createElement("p");
+    element.textContent = paragraph;
+    descriptionPanel.append(element);
+  });
 
   fitDetailTitle();
   document.querySelector("[data-native-share]").addEventListener("click", nativeShare);
