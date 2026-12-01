@@ -6,6 +6,7 @@ const translations = {
   pl: {
     brand: "Ćwiczenia Duchowne",
     nav_dates: "Terminy",
+    nav_contact: "Kontakt",
     nav_about: "Czym są?",
     nav_for_whom: "Dla kogo?",
     nav_popes: "Papieże",
@@ -43,6 +44,7 @@ const translations = {
   en: {
     brand: "Spiritual Exercises",
     nav_dates: "Dates",
+    nav_contact: "Contact",
     nav_about: "What are they?",
     nav_for_whom: "For whom?",
     nav_popes: "Popes",

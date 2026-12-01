@@ -864,6 +864,16 @@ p + p {
   font-weight: 900;
 }
 
+.contact-details {
+  font-style: normal;
+  overflow-wrap: anywhere;
+}
+
+.contact-details a {
+  color: var(--red-dark);
+  text-underline-offset: 4px;
+}
+
 .footer {
   padding: 34px 0;
   color: #fff;

@@ -7,6 +7,7 @@ const translations = {
     nav_for_whom: "Dla kogo?",
     nav_popes: "Papieże",
     nav_dates: "Terminy",
+    nav_contact: "Kontakt",
     home: "Strona główna",
     see_dates: "Zobacz terminy",
     back: "Wróć",
@@ -32,13 +33,13 @@ const translations = {
     placeholder_monastery: "Klasztor",
     placeholder_silence: "Retiro w ciszy",
     placeholder_ignatius: "Święty Ignacy",
-    prayer_points_title: "Punkty do modlitwy",
+    prayer_points_title: "Wprowadzenie do modlitwy",
     sacraments_title: "Sakramenty",
     adoration_title: "Adoracja Najświętszego Sakramentu",
     direction_title: "Kierownictwo duchowe",
     silence_title: "Milczenie",
     how_intro: "Struktura Ćwiczeń Duchowych opiera się na planie dnia przedstawionym na początku rekolekcji przez kapłana prowadzącego. Harmonogram jest zawsze dostępny dla wszystkich uczestników i może nieco się różnić w zależności od charakteru rekolekcji oraz osoby prowadzącej. Niezależnie jednak od szczegółowego układu dnia, Ćwiczenia Duchowe mają kilka stałych i istotnych elementów, które pomagają wejść w głębokie spotkanie z Bogiem i owocnie przeżyć czas rekolekcji.",
-    prayer_points_p1: "Jednym z najważniejszych elementów dnia są tzw. punkty. Są to krótkie konferencje, zwykle trwające około trzydziestu minut, podczas których kapłan prowadzący przedstawia treść medytacji lub kontemplacji przewidzianych w Księdze Ćwiczeń Duchowych św. Ignacego Loyoli.",
+    prayer_points_p1: "Jednym z najważniejszych elementów dnia są wprowadzenia do modlitwy. Są to krótkie konferencje, zwykle trwające około trzydziestu minut, podczas których kapłan prowadzący przedstawia treść medytacji lub kontemplacji przewidzianych w Księdze Ćwiczeń Duchowych św. Ignacego Loyoli.",
     prayer_points_p2: "Kapłan wiernie wprowadza uczestników w historię kontemplacji albo w temat medytacji proponowany przez św. Ignacego. Celem tych konferencji jest przygotowanie rekolektanta do osobistej modlitwy. Następnie, podczas medytacji, każdy może sam rozważać otrzymane treści przed Bogiem, zatrzymać się nad nimi i pozwolić, aby prowadziły go do głębszego poznania prawdy.",
     prayer_points_p3: "Jak pisze św. Ignacy w Ćwiczeniach Duchowych, chodzi o to, aby rekolektant mógł „rozważać i zastanawiać się sam nad sobą”, odkrywając prawdy zarówno przez własne rozumowanie, jak i przez światło rozumu oświeconego Bożą łaską (por. Ćwiczenia Duchowe, nr 2).",
     sacraments_p1: "Podczas Ćwiczeń Duchowych rekolektanci mają codzienny dostęp do sakramentów.",
@@ -59,7 +60,7 @@ const translations = {
     title_saintIgnatius: "Kto napisał Ćwiczenia Duchowe? | Św. Ignacy Loyola",
     description_saintIgnatius: "Strona o św. Ignacym Loyoli, autorze Ćwiczeń Duchownych.",
     title_howItWorks: "Jak przebiegają Ćwiczenia Duchowe?",
-    description_howItWorks: "Opis elementów Ćwiczeń Duchownych: punkty do modlitwy, sakramenty, adoracja, kierownictwo duchowe i milczenie."
+    description_howItWorks: "Opis elementów Ćwiczeń Duchownych: wprowadzenie do modlitwy, sakramenty, adoracja, kierownictwo duchowe i milczenie."
   },
   en: {
     brand: "Spiritual Exercises",
@@ -67,6 +68,7 @@ const translations = {
     nav_for_whom: "For whom?",
     nav_popes: "Popes",
     nav_dates: "Dates",
+    nav_contact: "Contact",
     home: "Home",
     see_dates: "See dates",
     back: "Back",
@@ -92,13 +94,13 @@ const translations = {
     placeholder_monastery: "Monastery",
     placeholder_silence: "Silent retreat",
     placeholder_ignatius: "St. Ignatius",
-    prayer_points_title: "Points for prayer",
+    prayer_points_title: "Introduction to prayer",
     sacraments_title: "Sacraments",
     adoration_title: "Adoration of the Blessed Sacrament",
     direction_title: "Spiritual direction",
     silence_title: "Silence",
     how_intro: "The structure of the Spiritual Exercises is based on the daily schedule presented at the beginning of the retreat by the priest leading it. The schedule is always available to all participants and may vary slightly depending on the character of the retreat and the person leading it. Regardless of the exact order of the day, the Spiritual Exercises have several constant and essential elements that help participants enter into a deep encounter with God and fruitfully live the time of retreat.",
-    prayer_points_p1: "One of the most important elements of the day are the so-called points. These are short conferences, usually lasting about thirty minutes, during which the priest presents the content of the meditation or contemplation provided in the Book of the Spiritual Exercises of St. Ignatius of Loyola.",
+    prayer_points_p1: "One of the most important elements of the day is the introduction to prayer. These are short conferences, usually lasting about thirty minutes, during which the priest presents the content of the meditation or contemplation provided in the Book of the Spiritual Exercises of St. Ignatius of Loyola.",
     prayer_points_p2: "The priest faithfully introduces participants to the history of the contemplation or to the theme of the meditation proposed by St. Ignatius. The purpose of these conferences is to prepare the retreatant for personal prayer. Then, during meditation, each person can personally consider the received content before God, pause over it, and allow it to lead them to a deeper knowledge of the truth.",
     prayer_points_p3: "As St. Ignatius writes in the Spiritual Exercises, the point is that the retreatant may “consider and reflect by himself,” discovering truths both through his own reasoning and through the light of reason enlightened by God's grace (cf. Spiritual Exercises, no. 2).",
     sacraments_p1: "During the Spiritual Exercises, retreatants have daily access to the sacraments.",
@@ -119,7 +121,7 @@ const translations = {
     title_saintIgnatius: "Who wrote the Spiritual Exercises? | St. Ignatius of Loyola",
     description_saintIgnatius: "A page about St. Ignatius of Loyola, author of the Spiritual Exercises.",
     title_howItWorks: "How do the Spiritual Exercises work?",
-    description_howItWorks: "A description of the elements of the Spiritual Exercises: points for prayer, sacraments, adoration, spiritual direction, and silence."
+    description_howItWorks: "A description of the elements of the Spiritual Exercises: introductions to prayer, sacraments, adoration, spiritual direction, and silence."
   }
 };
 
